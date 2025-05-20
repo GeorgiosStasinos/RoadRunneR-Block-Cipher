@@ -16,3 +16,11 @@ _**RoadRunneR Design**_
 RoadRunneR is a Feistel-type block cipher with a 64-bit block size and 128-bit key length. The encryption is based on a 4-round SPN structure and includes initial and final whitening, enhancing the system's security. The design follows the hierarchy described below.
 
 ![image](https://github.com/user-attachments/assets/31f2c567-46b3-44d6-b79f-8c938f86d0de)
+
+_**S-Box Layer**_
+
+The S-Box (Substitution Box) is a critical component in cryptographic algorithms, responsible for introducing non-linearity and confusion into the ciphertext. The S-Box takes a 4-bit input and converts it to a 4-bit output based on a predefined substitution table shown below:
+
+![image](https://github.com/user-attachments/assets/05cecb10-212f-4640-b156-3c619aa562ea)
+
+_**Diffusion Layer**_
