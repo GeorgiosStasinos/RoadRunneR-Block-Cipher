@@ -1,9 +1,14 @@
 # RoadRunneR-Block-Cipher
-A Small And Fast Bitslice Block Cipher For Low Cost 8-bit Processors
+**Project Overview**
+This repository contains the implementation of RoadRunneR, a bitslice block cipher designed for 8-bit CPUs. RoadRunneR stands out for its efficiency, low memory usage, and high security against differential and linear cryptanalysis.
 
-Here you can find an approach to design the RoadRunner Block Cipher in VHDL.
+**Project Goals**
+The main objective of this project is the implementation of RoadRunneR, a bitslice block cipher designed for 8-bit CPUs. RoadRunneR distinguishes itself through its efficiency, low memory usage, and high security against differential and linear attacks.
 
+Key features that make it exceptional:
 
-![image](https://github.com/user-attachments/assets/a6e65131-e7d4-4e19-a133-1cc6a3872dac)
+Bitslice implementation: Minimizes memory usage by avoiding look-up tables and improves performance.
 
-Above, you can see the flow our Cipher is following:
+Proven security: The algorithm features a high number of active S-boxes, ensuring resistance to cryptographic attacks.
+
+Efficiency: RoadRunneR is lightweight and efficient, making it ideal for resource-constrained applications.
