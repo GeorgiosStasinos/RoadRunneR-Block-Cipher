@@ -1,6 +1,7 @@
 # RoadRunneR-Block-Cipher
 This is an independent implementation of the **RoadRunneR** block cipher, based on the paper:  
 ["RoadRunneR: A Small And Fast Bitslice Block Cipher for Low Cost 8-bit Processors"](https://eprint.iacr.org/2015/906.pdf)
+⚠️ **Note:** This is a research implementation. For commercial use, verify patent status. 
 
 _**Project Goals**_
 
