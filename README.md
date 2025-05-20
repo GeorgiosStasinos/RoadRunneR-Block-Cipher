@@ -1,4 +1,7 @@
 # RoadRunneR-Block-Cipher
+This is an independent implementation of the **RoadRunneR** block cipher, based on the paper:  
+["RoadRunneR: A Small And Fast Bitslice Block Cipher for Low Cost 8-bit Processors"](https://eprint.iacr.org/2015/906.pdf)
+
 _**Project Goals**_
 
 The main objective of this project is the implementation of RoadRunneR, a bitslice block cipher designed for 8-bit CPUs. RoadRunneR distinguishes itself through its efficiency, low memory usage, and high security against differential and linear attacks.
