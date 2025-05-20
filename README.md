@@ -1,5 +1,5 @@
 # RoadRunneR-Block-Cipher
-**Project Goals**
+_**Project Goals**_
 
 The main objective of this project is the implementation of RoadRunneR, a bitslice block cipher designed for 8-bit CPUs. RoadRunneR distinguishes itself through its efficiency, low memory usage, and high security against differential and linear attacks.
 
