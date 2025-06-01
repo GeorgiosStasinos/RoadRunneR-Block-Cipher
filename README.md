@@ -3,6 +3,7 @@ This is an independent implementation of the **RoadRunneR** block cipher, based 
 ["RoadRunneR: A Small And Fast Bitslice Block Cipher for Low Cost 8-bit Processors"](https://eprint.iacr.org/2015/906.pdf)
 
 ⚠️ **Note 1:** This is a research implementation. For commercial use, verify patent status. 
+
 ⚠️ **Note 2:** The code is not working properly,something is off. 
 
 _**Project Goals**_
